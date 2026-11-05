@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { BrainCircuit, Compass, Cpu } from "lucide-react";
+import { BrainCircuit, Code2, Compass, Cpu, Database, Layers } from "lucide-react";
 
 import { Reveal, SectionHeading } from "./ui";
 
@@ -34,13 +34,43 @@ const team = [
     gradient: "from-electric to-violet",
     glow: "group-hover:shadow-violet/20",
   },
+  {
+    name: "Aditya Varma",
+    initials: "AV",
+    role: "Full Stack Developer",
+    focus: "Web Apps & API Design",
+    bio: "Builds clean, maintainable features across the stack, from database schema to the screen your customers actually use.",
+    icon: Layers,
+    gradient: "from-emerald-300 to-cyan",
+    glow: "group-hover:shadow-emerald-300/20",
+  },
+  {
+    name: "Karthik Raman",
+    initials: "KR",
+    role: "Backend Developer",
+    focus: "Automation & Data Pipelines",
+    bio: "Wires up integrations, queues and databases so your automations run reliably in the background without anyone babysitting them.",
+    icon: Database,
+    gradient: "from-sky-300 to-electric",
+    glow: "group-hover:shadow-sky-300/20",
+  },
+  {
+    name: "Ananya Iyer",
+    initials: "AI",
+    role: "Frontend Developer",
+    focus: "Dashboards & User Experience",
+    bio: "Turns complex workflows into simple, fast interfaces that your team picks up on day one without a manual.",
+    icon: Code2,
+    gradient: "from-fuchsia-300 to-violet",
+    glow: "group-hover:shadow-fuchsia-300/20",
+  },
 ];
 
 export function Team() {
   return (
     <section id="team" className="relative scroll-mt-24 py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
-        <SectionHeading eyebrow="The team" title={<>Three people. <span className="text-gradient">Zero hand-offs.</span></>} center>
+        <SectionHeading eyebrow="The team" title={<>Six people. <span className="text-gradient">Zero hand-offs.</span></>} center>
           The people you meet on the first call are the people who build your product. We don&apos;t subcontract and
           there&apos;s no bait-and-switch.
         </SectionHeading>

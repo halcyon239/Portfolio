@@ -12,10 +12,9 @@ const fade = (delay: number) => ({
 });
 
 const stats = [
-  { value: "3", label: "Senior specialists" },
+  { value: "6", label: "Senior specialists" },
   { value: "1", label: "Dedicated Product Owner" },
   { value: "30d", label: "Free production support" },
-  { value: "Ex-ADP", label: "Enterprise-tested" },
 ];
 
 export function Hero() {
@@ -45,8 +44,8 @@ export function Hero() {
           </motion.h1>
 
           <motion.p {...fade(0.28)} className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-slate-400">
-            A Product Owner and two ex-ADP engineers, working as one unit. You get enterprise-grade engineering, a single
-            accountable point of contact, and software that serves your business goals, not just the ticket.
+            We turn repetitive, manual business work into AI-powered systems that run on their own, so your team can
+            focus on growth instead of busywork.
           </motion.p>
 
           <motion.div {...fade(0.4)} className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -65,7 +64,7 @@ export function Hero() {
             </a>
           </motion.div>
 
-          <motion.dl {...fade(0.55)} className="mt-14 grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-4">
+          <motion.dl {...fade(0.55)} className="mt-14 grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3">
             {stats.map((s) => (
               <div key={s.label} className="border-l border-white/10 pl-4">
                 <dt className="sr-only">{s.label}</dt>
@@ -86,6 +85,7 @@ const team = [
   { initials: "BC", ring: "from-amber-300 to-orange-500" },
   { initials: "SK", ring: "from-cyan to-electric" },
   { initials: "NG", ring: "from-electric to-violet" },
+  { initials: "AV", ring: "from-emerald-300 to-cyan" },
 ];
 
 const steps = [
@@ -123,7 +123,7 @@ function HeroVisual() {
           <LogoMark className="size-10 shrink-0" />
           <div className="min-w-0 flex-1">
             <p className="font-display font-semibold text-white">{brand.name}</p>
-            <p className="truncate text-xs text-slate-400">1 Product Owner + 2 AI engineers</p>
+            <p className="truncate text-xs text-slate-400">1 Product Owner + 5 developers</p>
           </div>
           <div className="flex -space-x-2" aria-hidden="true">
             {team.map((m) => (

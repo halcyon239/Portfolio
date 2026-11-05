@@ -4,9 +4,9 @@ import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
 import { Navbar } from "./components/Navbar";
+import { Sectors } from "./components/Sectors";
 import { Services } from "./components/Services";
 import { Team } from "./components/Team";
-import { WhyUs } from "./components/WhyUs";
 import { Work } from "./components/Work";
 
 export default function App() {
@@ -29,8 +29,8 @@ export default function App() {
       <Navbar />
       <main id="main" className="overflow-x-clip">
         <Hero />
+        <Sectors />
         <Services />
-        <WhyUs />
         <Work />
         <Team />
         <Contact />

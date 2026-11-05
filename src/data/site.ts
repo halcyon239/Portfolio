@@ -17,8 +17,8 @@ export const contact = {
 };
 
 export const navLinks = [
+  { href: "#sectors", label: "Sectors" },
   { href: "#services", label: "Services" },
-  { href: "#why-us", label: "Why Us" },
   { href: "#work", label: "Work" },
   { href: "#team", label: "Team" },
 ];
