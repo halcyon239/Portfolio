@@ -45,8 +45,8 @@ const team = [
     glow: "group-hover:shadow-emerald-300/20",
   },
   {
-    name: "Karthik Raman",
-    initials: "KR",
+    name: "Sai Kiran Reddy",
+    initials: "SR",
     role: "Backend Developer",
     focus: "Automation & Data Pipelines",
     bio: "Wires up integrations, queues and databases so your automations run reliably in the background without anyone babysitting them.",
@@ -55,8 +55,8 @@ const team = [
     glow: "group-hover:shadow-sky-300/20",
   },
   {
-    name: "Ananya Iyer",
-    initials: "AI",
+    name: "Praneeth Kumar",
+    initials: "PK",
     role: "Frontend Developer",
     focus: "Dashboards & User Experience",
     bio: "Turns complex workflows into simple, fast interfaces that your team picks up on day one without a manual.",
