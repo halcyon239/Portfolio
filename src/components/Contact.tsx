@@ -1,23 +1,13 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Mail, MessageSquareText } from "lucide-react";
+import { ArrowRight, CheckCircle2, Mail, Phone } from "lucide-react";
 import { useState, type FormEvent, type ReactNode } from "react";
 
 import { brand, contact } from "../data/site";
-import { InstagramIcon, WhatsAppIcon, XIcon } from "./BrandIcons";
 import { Reveal } from "./ui";
 
-const socials: { label: string; handle: string; href: string; icon: ReactNode; external?: boolean }[] = [
-  { label: "Twitter / X", handle: contact.twitterHandle, href: contact.twitter, icon: <XIcon className="size-5" />, external: true },
-  { label: "Instagram", handle: contact.instagramHandle, href: contact.instagram, icon: <InstagramIcon className="size-5" />, external: true },
-  {
-    label: "WhatsApp",
-    handle: contact.phoneDisplay,
-    href: `https://wa.me/${contact.phoneE164.replace("+", "")}`,
-    icon: <WhatsAppIcon className="size-5" />,
-    external: true,
-  },
-  { label: "Email", handle: contact.email, href: `mailto:${contact.email}`, icon: <Mail className="size-5" /> },
-  { label: "SMS / Message", handle: contact.phoneDisplay, href: `sms:${contact.phoneE164}`, icon: <MessageSquareText className="size-5" /> },
+const reachUs: { label: string; value: string; href: string; icon: ReactNode }[] = [
+  { label: "Email", value: contact.email, href: `mailto:${contact.email}`, icon: <Mail className="size-5" /> },
+  { label: "Phone", value: contact.phoneDisplay, href: `tel:${contact.phoneE164}`, icon: <Phone className="size-5" /> },
 ];
 
 const field =
@@ -59,11 +49,10 @@ export function Contact() {
             </p>
 
             <ul className="mt-10 grid gap-3 sm:grid-cols-2">
-              {socials.map((s) => (
+              {reachUs.map((s) => (
                 <li key={s.label}>
                   <a
                     href={s.href}
-                    {...(s.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     className="group glass flex items-center gap-3 rounded-2xl p-3.5 transition hover:border-cyan/30 hover:bg-white/[0.06]"
                   >
                     <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/5 text-slate-300 transition group-hover:bg-gradient-to-br group-hover:from-cyan group-hover:to-violet group-hover:text-white">
@@ -71,7 +60,7 @@ export function Contact() {
                     </span>
                     <span className="min-w-0">
                       <span className="block text-sm font-medium text-white">{s.label}</span>
-                      <span className="block truncate text-xs text-slate-500">{s.handle}</span>
+                      <span className="block truncate text-xs text-slate-500">{s.value}</span>
                     </span>
                   </a>
                 </li>

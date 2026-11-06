@@ -1,5 +1,12 @@
 import { brand, contact, navLinks } from "../data/site";
+import { InstagramIcon, WhatsAppIcon, XIcon } from "./BrandIcons";
 import { Logo } from "./Logo";
+
+const socials = [
+  { label: "Twitter / X", href: contact.twitter, icon: <XIcon className="size-4" /> },
+  { label: "Instagram", href: contact.instagram, icon: <InstagramIcon className="size-4" /> },
+  { label: "WhatsApp", href: `https://wa.me/${contact.phoneE164.replace("+", "")}`, icon: <WhatsAppIcon className="size-4" /> },
+];
 
 const YEAR = new Date().getFullYear();
 
@@ -27,6 +34,21 @@ export function Footer() {
             </li>
           </ul>
         </nav>
+        <ul className="flex gap-3">
+          {socials.map((s) => (
+            <li key={s.label}>
+              <a
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={s.label}
+                className="grid size-9 place-items-center rounded-lg border border-white/10 bg-white/5 text-slate-400 transition hover:border-cyan/40 hover:text-white"
+              >
+                {s.icon}
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
       <p className="pb-8 text-center text-xs text-slate-600">
         © {YEAR} {brand.name}. Crafted with care, shipped with a support guarantee.

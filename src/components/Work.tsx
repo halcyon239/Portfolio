@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { FlaskConical, GitBranch, Network, Pause, Play, Plus, ScrollText, Sparkles, Workflow } from "lucide-react";
+import { GitBranch, Network, Pause, Play, ScrollText, Workflow } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Reveal, SectionHeading } from "./ui";
@@ -51,12 +51,9 @@ export function Work() {
           A look inside a production-grade agentic system we designed and built from the first commit.
         </SectionHeading>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_300px]">
+        <div className="mt-14 grid grid-cols-1 gap-6">
           <Reveal>
             <MacroChainCard />
-          </Reveal>
-          <Reveal delay={0.15}>
-            <BrewingCard />
           </Reveal>
         </div>
       </div>
@@ -213,37 +210,5 @@ function MacroChainCard() {
         </p>
       </div>
     </motion.article>
-  );
-}
-
-function BrewingCard() {
-  return (
-    <div className="relative flex h-full min-h-80 flex-col items-center justify-center overflow-hidden rounded-3xl border border-dashed border-white/15 bg-white/[0.015] p-8 text-center">
-      <div aria-hidden="true" className="absolute inset-0 grid-bg opacity-60" />
-      <motion.div
-        className="relative grid size-16 place-items-center rounded-2xl border border-white/10 bg-white/5"
-        animate={{ rotate: [0, -6, 6, 0] }}
-        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-      >
-        <FlaskConical className="size-7 text-violet" />
-        <motion.span
-          className="absolute -top-1 -right-1"
-          animate={{ scale: [1, 1.3, 1], opacity: [0.6, 1, 0.6] }}
-          transition={{ duration: 2, repeat: Infinity }}
-        >
-          <Sparkles className="size-4 text-cyan" />
-        </motion.span>
-      </motion.div>
-      <h3 className="relative mt-6 font-display text-xl font-semibold text-white">More projects brewing</h3>
-      <p className="relative mt-2 text-sm leading-relaxed text-slate-400">
-        New agentic builds are in the lab right now. Yours could be the next case study here.
-      </p>
-      <a
-        href="#contact"
-        className="relative mt-6 inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-white transition hover:border-cyan/40 hover:bg-cyan/10"
-      >
-        <Plus className="size-4" /> Start a project
-      </a>
-    </div>
   );
 }
