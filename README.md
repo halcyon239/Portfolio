@@ -1,4 +1,4 @@
-# Trivium Labs: agency portfolio
+# Autonomi Labs: agency portfolio
 
 Single-page portfolio built with React 19, Tailwind CSS v4, Framer Motion and Lucide React (Vite).
 

@@ -12,8 +12,8 @@ const fade = (delay: number) => ({
 });
 
 const stats = [
-  { value: "6", label: "Senior specialists" },
-  { value: "1", label: "Dedicated Product Owner" },
+  { value: "2", label: "Senior AI & full-stack engineers" },
+  { value: "100%", label: "Guardrailed, security-reviewed builds" },
   { value: "30d", label: "Free production support" },
 ];
 
@@ -44,8 +44,8 @@ export function Hero() {
           </motion.h1>
 
           <motion.p {...fade(0.28)} className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-slate-400">
-            We turn repetitive, manual business work into AI-powered systems that run on their own, so your team can
-            focus on growth instead of busywork.
+            We turn repetitive, manual work into AI-powered systems that run on their own, engineered with guardrails,
+            security and quality built in from day one.
           </motion.p>
 
           <motion.div {...fade(0.4)} className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -82,16 +82,14 @@ export function Hero() {
 }
 
 const team = [
-  { initials: "BC", ring: "from-amber-300 to-orange-500" },
   { initials: "SK", ring: "from-cyan to-electric" },
   { initials: "NG", ring: "from-electric to-violet" },
-  { initials: "AV", ring: "from-emerald-300 to-cyan" },
 ];
 
 const steps = [
-  { icon: Compass, title: "Plan & scope", detail: "Goals & roadmap", owner: "Product Owner", color: "text-amber-300" },
-  { icon: Bot, title: "Build the AI", detail: "Agents & GraphRAG", owner: "AI Engineers", color: "text-cyan" },
-  { icon: Code2, title: "Ship the product", detail: "Next.js · FastAPI · Postgres", owner: "AI Engineers", color: "text-violet" },
+  { icon: Compass, title: "Plan & scope", detail: "Goals & roadmap", owner: "Both engineers", color: "text-amber-300" },
+  { icon: Bot, title: "Build the AI", detail: "Agents & GraphRAG", owner: "Satwik", color: "text-cyan" },
+  { icon: Code2, title: "Ship the product", detail: "Next.js · FastAPI · Postgres", owner: "Nikhil", color: "text-violet" },
 ];
 
 const STEP_MS = 1800;
@@ -123,7 +121,7 @@ function HeroVisual() {
           <LogoMark className="size-10 shrink-0" />
           <div className="min-w-0 flex-1">
             <p className="font-display font-semibold text-white">{brand.name}</p>
-            <p className="truncate text-xs text-slate-400">1 Product Owner + 5 developers</p>
+            <p className="truncate text-xs text-slate-400">2 senior engineers, built to production standard</p>
           </div>
           <div className="flex -space-x-2" aria-hidden="true">
             {team.map((m) => (

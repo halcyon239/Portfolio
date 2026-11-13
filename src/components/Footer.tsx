@@ -51,7 +51,7 @@ export function Footer() {
         </ul>
       </div>
       <p className="pb-8 text-center text-xs text-slate-600">
-        © {YEAR} {brand.name}. Crafted with care, shipped with a support guarantee.
+        © {YEAR} {brand.name}. Built by two engineers, shipped with a support guarantee.
       </p>
     </footer>
   );

@@ -1,6 +1,6 @@
 import { brand } from "../data/site";
 
-/** Three nodes (PO + 2 engineers) converging on one point: the client's outcome. */
+/** Three nodes (2 engineers + the client) converging on one point: the client's outcome. */
 export function LogoMark({ className = "size-8" }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">

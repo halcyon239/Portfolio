@@ -44,8 +44,8 @@ export function Contact() {
               Ready to <span className="text-gradient">automate</span> and <span className="text-gradient">scale?</span>
             </h2>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-slate-400">
-              Tell us where you want to be in 90 days. Within 24 hours you&apos;ll get a reply from our Product Owner
-              with honest next steps, even if that means we&apos;re not the right fit.
+              Tell us where you want to be in 90 days. Within 24 hours you&apos;ll get a reply straight from one of the
+              engineers with honest next steps, even if that means we&apos;re not the right fit.
             </p>
 
             <ul className="mt-10 grid gap-3 sm:grid-cols-2">

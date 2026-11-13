@@ -22,7 +22,7 @@ export function Navbar() {
         }`}
         aria-label="Primary"
       >
-        <a href="#top" aria-label="Trivium Labs, back to top">
+        <a href="#top" aria-label="Autonomi Labs, back to top">
           <Logo />
         </a>
 
