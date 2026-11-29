@@ -6,28 +6,30 @@ import { Reveal, SectionHeading } from "./ui";
 
 const FRAME_MS = 3800;
 
+const base = import.meta.env.BASE_URL;
+
 // Captured from the MacroChain app running locally on its demo fixtures.
 const frames = [
   {
-    src: "/macrochain/landing.webp",
+    src: `${base}macrochain/landing.webp`,
     title: "See the shockwave before the market does",
     caption: "The product's landing page: one macro catalyst, mapped across 1st-, 2nd- and 3rd-order stocks.",
     fit: "object-cover",
   },
   {
-    src: "/macrochain/contagion-graph.webp",
+    src: `${base}macrochain/contagion-graph.webp`,
     title: "Contagion graph",
     caption: "A Taiwan earthquake scenario spreads across 32 linked companies, scored by a deterministic contagion engine.",
     fit: "object-cover",
   },
   {
-    src: "/macrochain/impact-paths.webp",
+    src: `${base}macrochain/impact-paths.webp`,
     title: "Explainable impact paths",
     caption: "Click any stock to see its Contagion Impact Score and the exact supply-chain paths that put it in the blast radius.",
     fit: "object-cover",
   },
   {
-    src: "/macrochain/war-room.webp",
+    src: `${base}macrochain/war-room.webp`,
     title: "LangGraph War Room",
     caption: "Scout, critic and citation-guard agents write a trade brief in which every claim links back to a filing.",
     fit: "object-contain",
